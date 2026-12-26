@@ -79,3 +79,5 @@ h4{font-family:Spectral,Georgia,serif;font-weight:500;font-size:21px;line-height
 .facts b{display:block;font-family:Spectral,Georgia,serif;font-weight:500;font-size:30px;line-height:1.1;color:var(--accent)}
 .projects{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:20px}
 #teaching .lead{margin-bottom:8px}
+.hero .profiles{margin-top:18px;font-size:15px}
+.hero .profiles a{color:#fff}
